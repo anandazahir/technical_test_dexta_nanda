@@ -58,3 +58,8 @@ coverage/
 # Next.js specific
 .next/
 frontend/.next/
+
+# Configuration files (Ignored from GitHub)
+.gitignore
+.prettierrc
+.prettierignore
