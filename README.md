@@ -187,7 +187,6 @@ All API responses follow a standardized wrapper format:
 
 - 🔐 **JWT Authentication** — Secure token-based authentication
 - 🍪 **Cookie-based Session** — Server-side route protection via Next.js middleware
-- 🌙 **Dark Mode** — Full dark/light theme support
 - 🔔 **Toast Notifications** — Real-time feedback for all user actions (success/error)
 - 📱 **Responsive Layout** — Works on desktop and tablet screens
 - 🛡️ **Role-based Access Control** — Admin-only routes are protected both client-side and server-side
