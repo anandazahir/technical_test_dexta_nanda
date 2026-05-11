@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import "./globals.css";
+import { ThemeProvider } from "@/components/theme-provider";
+import { Toaster } from "@/components/ui/sonner";
+
+const fontSans = Inter({ subsets: ["latin"], variable: "--font-sans" });
+
+export const metadata: Metadata = {
+  title: "WFH Attandance System",
+  description: "Work From Home Attendance System",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" suppressHydrationWarning className={fontSans.variable}>
+      <body className="antialiased bg-background">
+        <ThemeProvider>{children}</ThemeProvider>
+        <Toaster />
+      </body>
+    </html>
+  );
+}
